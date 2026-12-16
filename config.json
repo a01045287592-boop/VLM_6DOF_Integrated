@@ -1,0 +1,14 @@
+{
+  "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+  "adapter_path": "/home/min/VLM_6DOF_GitHub/models/final_adapter",
+  "observation_file": null,
+  "roi": [
+    6,
+    12,
+    998,
+    708
+  ],
+  "manual_max_edge": 1400,
+  "observation_max_edge": 800,
+  "max_new_tokens": 256
+}

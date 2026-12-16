@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+*.log
+uploads/*
+!uploads/.gitkeep
+outputs/*
+!outputs/.gitkeep
+*.tmp
+.DS_Store
+# The original base Qwen model belongs in the Hugging Face cache, not Git.
+.cache/
+huggingface_cache/
+# Full training/optimizer checkpoints are not required for inference.
+qlora_training/checkpoints/
+# Do NOT ignore models/final_adapter/adapter_model.safetensors if using Git LFS.
